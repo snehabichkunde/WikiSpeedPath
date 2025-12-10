@@ -46,3 +46,5 @@ Thumbs.db
 
 # Project-specific ignores
 docs/roughplan.txt
+# Ignore all large data files
+data/*
