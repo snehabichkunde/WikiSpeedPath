@@ -1,0 +1,48 @@
+# Ignore build output
+/build/
+/bin/
+/obj/
+/out/
+/CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Ignore compiled object files
+*.o
+*.obj
+*.lo
+*.la
+
+# Ignore libraries
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+
+# Ignore executables
+*.exe
+*.out
+*.app
+
+# Ignore generated files
+*.log
+*.pch
+*.pdb
+*.mod
+*.sdf
+
+# Editor/IDE files
+*.swp
+*~
+*.kate-swp
+.vscode/
+.idea/
+
+# Ignore macOS / Windows junk
+.DS_Store
+Thumbs.db
+
+# Project-specific ignores
+docs/roughplan.txt
